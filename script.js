@@ -418,7 +418,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 // =========================================
-// * Bouton 
+// * Bouton Cursus scolaire 
 // =========================================
 document.addEventListener('DOMContentLoaded', function() {
   const btn1 = document.getElementById('btn-1');
@@ -512,59 +512,68 @@ document.addEventListener('DOMContentLoaded', function() {
       <li><strong>Éthique :</strong> Appliquer une démarche de "Hacker Éthique" dans un cadre légal et professionnel.</li>
     </ul>
 
-<p>
-      Diplômé en tant qu'<strong>>Administrateur systèmes, réseaux et cybersécurité (Titre RNCP Niveau 6)</strong>, cette année a consolidé ma capacité à intervenir sur des architectures d'entreprise tout en garantissant un niveau de sécurité maximal.
+    <p>
+      Diplômé en tant qu'<strong>Administrateur systèmes, réseaux et cybersécurité (Titre RNCP Niveau 6)</strong>, cette année a consolidé ma capacité à intervenir sur des architectures d'entreprise tout en garantissant un niveau de sécurité maximal.
     </p>
     <p>Lien vers le titre RNCP: <a href="https://www.francecompetences.fr/recherche/rncp/39611/" target="_blank" style="color: inherit; text-decoration: underline;">RNCP39611</a></p>
   `;
 
-const contentMaster = `
+  const contentMaster = `
     <p>
-      Actuellement en <strong>Master Informatique parcours Conception de Systèmes et Cybersécurité</strong> à l'UPEC, je me spécialise dans l'intégration de la sécurité sur l'ensemble du cycle de vie logiciel et des infrastructures connectées.
+      Actuellement en <strong>Mastère Cyberdéfense & Management de la Cybersécurité</strong> à l'EFREI Paris, en alternance chez <strong>Amazon</strong> en tant qu'IT Support Engineer, je développe une double compétence : l'expertise technique en sécurité des infrastructures et le pilotage de la cybersécurité à l'échelle d'une organisation.
     </p>
 
-    <h3>🔍 Expertise en Ingénierie & Cybersécurité</h3>
+    <h3>🔍 Expertise Cyberdéfense & Gouvernance</h3>
     <ul>
-      <li>🔹 <strong>Conception Sécurisée :</strong> Élaboration d'architectures logicielles et systèmes nativement protégées (Security by Design).</li>
-      <li>🔹 <strong>Sécurité IoT & Embarquée :</strong> Analyse et sécurisation des protocoles dédiés à l'Internet des Objets et aux systèmes communicants.</li>
-      <li>🔹 <strong>Audit & Remédiation :</strong> Identification des cybermenaces, analyse de vulnérabilités et mise en œuvre de solutions correctives.</li>
-      <li>🔹 <strong>Développement Avancé :</strong> Maîtrise des paradigmes de programmation sécurisée pour les applications Cloud et traditionnelles.</li>
+      <li>🔹 <strong>Gouvernance & Conformité :</strong> Politique de sécurité des SI (PSSI), gestion des risques, normes ISO et Lead Implementer ISO 27001.</li>
+      <li>🔹 <strong>Renseignement sur les Menaces :</strong> OSINT, Cyber Threat Intelligence (CTI), analyse de malwares et sécurité IT/OT.</li>
+      <li>🔹 <strong>Gestion de Crise :</strong> Pilotage d'une cellule de crise, communication de crise et exercices de simulation (wargames).</li>
+      <li>🔹 <strong>Audit & Investigation :</strong> Tests d'intrusion, audit de sécurité, forensics et SOC augmenté par l'IA.</li>
     </ul>
 
-    <h3>🛡️ Compétences Métiers Visées</h3>
+    <h3>🛡️ Programme sur 2 ans</h3>
     <table class="bts-table">
       <thead>
         <tr>
-          <th>Axe Opérationnel</th>
-          <th>Expertise Technique</th>
+          <th>Axe</th>
+          <th>Modules Clés</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>Ingénierie Cyber</strong></td>
-          <td>Architecture logicielle, Pentesting et audit de sécurité applicative.</td>
+          <td><strong>Gouvernance & Risques</strong> (M1)</td>
+          <td>PSSI, gouvernance, audit et risques, normes et standards cyber, ISO 27001, veille cyber.</td>
         </tr>
         <tr>
-          <td><strong>Gestion de Projet</strong></td>
-          <td>Rédaction de cahiers des charges sécurisés et déploiement de solutions.</td>
+          <td><strong>Renseignement & Crise</strong> (M1)</td>
+          <td>OSINT, projet CTI, analyse de malwares, sécurité IT/OT, pilotage d'une cellule de crise.</td>
         </tr>
         <tr>
-          <td><strong>Innovation IoT</strong></td>
-          <td>Conception de systèmes embarqués sécurisés et architectures Cloud.</td>
+          <td><strong>Cyberdéfense Opérationnelle</strong> (M2)</td>
+          <td>SOC augmenté par l'IA, forensics, audit & tests d'intrusion, social engineering, wargame.</td>
+        </tr>
+        <tr>
+          <td><strong>Architecture & Stratégie</strong> (M2)</td>
+          <td>Architecture sécurisée & Cloud, cyberdéfense et souveraineté numérique, cybercrise internationale.</td>
+        </tr>
+        <tr>
+          <td><strong>Management</strong> (M1 & M2)</td>
+          <td>Conduite du changement, pilotage d'équipe projet, projets tutorés.</td>
         </tr>
       </tbody>
     </table>
 
     <h3>🎯 Objectifs de mon Alternance</h3>
     <ul>
-      <li><strong>Analyser :</strong> Évaluer les opportunités et la faisabilité technologique des projets complexes.</li>
-      <li><strong>Intégrer :</strong> Déployer des solutions de sécurité dès la phase de conception du logiciel.</li>
-      <li><strong>Optimiser :</strong> Réaliser des audits critiques sur des infrastructures existantes pour en durcir la résilience.</li>
+      <li><strong>Concevoir :</strong> Des architectures systèmes, réseaux et cloud sécurisées, robustes et évolutives.</li>
+      <li><strong>Protéger :</strong> Définir une politique de sécurité adaptée aux risques et mettre en œuvre les PCA/PRA.</li>
+      <li><strong>Accompagner :</strong> Sensibiliser les équipes aux bonnes pratiques et conduire le changement.</li>
     </ul>
 
     <p>
-      Ce cursus au sein de l'<strong>UFR de Sciences et Technologie</strong> me prépare à devenir un acteur clé de la défense des SI, capable de piloter des projets d'envergure en tant qu'Ingénieur Expert en Cybersécurité.
+      Ce mastère prépare au titre <strong>Expert réseaux infrastructures et sécurité (Titre RNCP Niveau 7, bac+5)</strong>, délivré par 3iL, au rythme d'1 semaine à l'école pour 2 semaines en entreprise. Il complète mon socle réseau et mon orientation Cloud (<strong>AWS Certified Cloud Practitioner</strong>) pour évoluer vers des rôles de Cloud Architect, Cloud Support Engineer ou Customer Success.
     </p>
+    <p>Lien vers le titre RNCP: <a href="https://www.francecompetences.fr/recherche/rncp/39781/" target="_blank" style="color: inherit; text-decoration: underline;">RNCP39781</a></p>
   `;
 
   // Function to update content and active button
